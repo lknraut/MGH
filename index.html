@@ -1,6 +1,8 @@
+
 <!DOCTYPE html>
 <html lang="en">
-<head>
+    <!--
+    <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Maa Gayatri - POS System</title>
@@ -13,8 +15,12 @@
 <body class="bg-[#141414] text-white h-screen overflow-hidden flex flex-col">
 
     <!-- MAIN APP WRAPPER -->
+    <!--
+
     <div id="app-wrapper" class="flex flex-col h-full items-stretch">
     <!-- HEADER -->
+    <!--
+
     <header class="h-[60px] bg-[#0a6603] border-b border-[#6b5656] px-6 flex items-center justify-between shrink-0 z-10">
         <div class="flex items-center gap-3">
             <div class="text-2xl opacity-85">MGHR Online</div>
@@ -55,6 +61,8 @@
     <div class="flex flex-col md:flex-row flex-1 overflow-hidden">
         
         <!-- SIDEBAR -->
+    <!--
+
         <aside class="w-full md:w-[210px] bg-[#011100] border-b md:border-b-0 md:border-r border-[#6b5656] overflow-y-auto p-2 scrollbar-thin md:h-full h-[25vh] shrink-0" id="sidebar">
             <div class="text-[10px] font-semibold tracking-widest uppercase text-white/50 px-2 py-1 mb-1">
                 🚗 पार्सल
@@ -69,6 +77,8 @@
         </aside>
 
         <!-- WORKSPACE -->
+    <!--
+
         <main class="flex-1 flex flex-col min-w-0 relative">
             <div id="minimized-chips" class="minimised-strip"></div>
             
@@ -79,11 +89,15 @@
 
             <div id="order-window" class="hidden flex-1 flex flex-col overflow-hidden animate-in">
                 <!-- Window Content will be injected here -->
-            </div>
+        
+    <!--
+    </div>
         </main>
 
         <!-- RIGHT PANEL (SALES LOG) -->
-        <aside id="log-panel" class="w-full md:w-[340px] bg-[#000000] border-t md:border-t-0 md:border-l border-[#6b5656] flex flex-col transition-all duration-300 md:h-full h-[25vh] shrink-0">
+    
+    <!--
+    <aside id="log-panel" class="w-full md:w-[340px] bg-[#000000] border-t md:border-t-0 md:border-l border-[#6b5656] flex flex-col transition-all duration-300 md:h-full h-[25vh] shrink-0">
             <div class="p-4 border-b border-[#6b5656] flex items-center justify-between bg-[#111] cursor-pointer hover:bg-[#1d1b1b] transition-colors" onclick="toggleLog()">
                 <div class="flex items-center gap-2">
                     <i data-lucide="file-text" class="text-[#D4A84B] w-5 h-5"></i>
@@ -118,7 +132,9 @@
     </div>
 
     <!-- MODALS -->
-    <div id="settings-modal" class="hidden fixed inset-0 z-[100] modal-backdrop flex items-center justify-center p-4">
+   
+    <!--
+ <div id="settings-modal" class="hidden fixed inset-0 z-[100] modal-backdrop flex items-center justify-center p-4">
         <div class="bg-[#1C1C1C] border border-[#6b5656] rounded-xl w-full max-w-lg overflow-hidden shadow-2xl">
             <div class="p-5 border-b border-[#6b5656] flex items-center justify-between">
                 <h3 class="text-lg font-bold flex items-center gap-2 text-[#D4A84B]"><i data-lucide="settings" class="w-5 h-5"></i> Settings</h3>
@@ -156,7 +172,9 @@
     </div>
 
     <!-- ADMIN PANEL OVERLAY -->
-    <div id="admin-panel" class="hidden fixed inset-0 z-[2000] bg-black/95 flex flex-col p-6 overflow-hidden">
+   
+    <!--
+ <div id="admin-panel" class="hidden fixed inset-0 z-[2000] bg-black/95 flex flex-col p-6 overflow-hidden">
         <div class="flex justify-between items-center mb-4 shrink-0">
             <h2 class="text-2xl font-bold text-[#D4A84B]">Admin Panel</h2>
             <div class="flex bg-[#1C1C1C] border border-[#6b5656] rounded-lg overflow-hidden">
@@ -195,13 +213,17 @@
 
         <div id="admin-view-menu" class="flex gap-4 flex-1 overflow-hidden">
             <!-- Categories List -->
-            <div class="w-1/4 bg-[#1C1C1C] border border-[#6b5656] rounded-lg overflow-y-auto p-4 flex flex-col gap-2 scrollbar-thin">
+   
+    <!--
+         <div class="w-1/4 bg-[#1C1C1C] border border-[#6b5656] rounded-lg overflow-y-auto p-4 flex flex-col gap-2 scrollbar-thin">
                 <h3 class="font-bold text-lg border-b border-white/10 pb-2 mb-2">Categories</h3>
                 <div id="admin-cats" class="flex flex-col gap-2"></div>
                 <button onclick="addAdminCategory()" class="mt-4 bg-[#D4A84B] text-black font-bold py-2 rounded">+ New Category</button>
             </div>
             <!-- Items List -->
-            <div class="flex-1 bg-[#1C1C1C] border border-[#6b5656] rounded-lg overflow-y-auto p-4 flex flex-col scrollbar-thin">
+        
+    <!--
+    <div class="flex-1 bg-[#1C1C1C] border border-[#6b5656] rounded-lg overflow-y-auto p-4 flex flex-col scrollbar-thin">
                 <div class="flex justify-between border-b border-white/10 pb-2 mb-4 shrink-0">
                     <h3 class="font-bold text-lg" id="admin-cat-title">Select Category</h3>
                     <button onclick="addAdminItem()" id="btn-add-item" class="hidden bg-[#D4A84B] text-black font-bold px-4 py-1 rounded">+ New Item</button>
@@ -218,12 +240,16 @@
 
         <div id="admin-view-inventory" class="hidden flex gap-4 flex-1 overflow-hidden">
             <!-- Inventory Categories List -->
-            <div class="w-1/4 bg-[#1C1C1C] border border-[#6b5656] rounded-lg overflow-y-auto p-4 flex flex-col gap-2 scrollbar-thin">
+    
+    <!--
+        <div class="w-1/4 bg-[#1C1C1C] border border-[#6b5656] rounded-lg overflow-y-auto p-4 flex flex-col gap-2 scrollbar-thin">
                 <h3 class="font-bold text-lg border-b border-white/10 pb-2 mb-2">Inventory Types</h3>
                 <div id="admin-inv-cats" class="flex flex-col gap-2"></div>
             </div>
             <!-- Inventory Items List -->
-            <div class="flex-1 bg-[#1C1C1C] border border-[#6b5656] rounded-lg overflow-y-auto p-4 flex flex-col scrollbar-thin">
+         
+    <!--
+   <div class="flex-1 bg-[#1C1C1C] border border-[#6b5656] rounded-lg overflow-y-auto p-4 flex flex-col scrollbar-thin">
                 <div class="flex justify-between border-b border-white/10 pb-2 mb-4 shrink-0">
                     <h3 class="font-bold text-lg" id="admin-inv-title">Select Type</h3>
                     <button onclick="addInvItem()" id="btn-add-inv-item" class="hidden bg-[#185e13] text-white font-bold px-4 py-1 rounded">+ Add Stock Item</button>
@@ -241,13 +267,17 @@
         
         <div id="admin-view-recipes" class="hidden flex gap-4 flex-1 overflow-hidden">
             <!-- Items List -->
-            <div class="w-1/3 bg-[#1C1C1C] border border-[#6b5656] rounded-lg overflow-y-auto p-4 flex flex-col gap-4 scrollbar-thin">
+        
+    <!--
+    <div class="w-1/3 bg-[#1C1C1C] border border-[#6b5656] rounded-lg overflow-y-auto p-4 flex flex-col gap-4 scrollbar-thin">
                 <h3 class="font-bold text-lg border-b border-white/10 pb-2 shrink-0">Menu Items</h3>
                 <input type="text" id="recipe-search" placeholder="Search menu..." oninput="renderRecipeMenu()" class="w-full bg-[#141414] border border-[#6b5656] rounded px-3 py-2 text-sm focus:border-[#D4A84B] outline-none shrink-0">
                 <div id="admin-recipe-menu-list" class="flex flex-col gap-2 flex-1 overflow-y-auto scrollbar-thin"></div>
             </div>
             <!-- Recipe Editor -->
-            <div class="flex-1 bg-[#1C1C1C] border border-[#6b5656] rounded-lg overflow-y-auto p-4 flex flex-col scrollbar-thin relative">
+          
+    <!--
+  <div class="flex-1 bg-[#1C1C1C] border border-[#6b5656] rounded-lg overflow-y-auto p-4 flex flex-col scrollbar-thin relative">
                 <div id="recipe-editor-placeholder" class="absolute inset-0 flex items-center justify-center text-white/50">
                     Select a menu item from the left to edit its recipe.
                 </div>
@@ -287,6 +317,8 @@
     </div>
 
     <!-- PRINT OVERLAY -->
+
+    <!--
     <div id="print-overlay" class="hidden fixed inset-0 z-[1000] bg-black/90 flex flex-col items-center justify-center">
         <div class="bg-white text-black p-8 w-[320px] shadow-2xl relative">
             <div id="print-preview-content" class="receipt-font"></div>
@@ -300,6 +332,8 @@
     </div>
 
     <!-- WAITER ORDERS OVERLAY -->
+
+    <!--
     <div id="waiter-orders" class="fixed bottom-6 right-6 flex flex-col gap-3 z-[90] max-w-sm"></div>
 
     <iframe id="printFrame" class="hidden"></iframe>
@@ -307,8 +341,11 @@
 
     </div> <!-- END APP WRAPPER -->
 
+
+    <!--
     <script src="inventory-data.js"></script>
     <script src="pos-logic.js"></script>
     <script src="automation.js"></script>
 </body>
+    -->
 </html>
